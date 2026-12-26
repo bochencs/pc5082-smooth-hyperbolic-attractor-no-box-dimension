@@ -1,0 +1,8 @@
+$ python3 check_5082.py
+286093 prefixes, 17 terminal seams, and every chosen translation passed
+4 distinct first coordinates at n=1 passed
+16 distinct first coordinates at n=2 passed
+off-resonance exact overlap control: 2240 of 4096
+4096 distinct first coordinates at n=6 passed
+fixed-parameter margins and cardinality constants passed
+type-count exponents and Hausdorff and box gap margins passed

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or verification code, please cite it as below."
+title: "A Smooth Hyperbolic Attractor without Box Dimension (PC-5082)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-26
+repository-code: "https://github.com/bochencs/pc5082-smooth-hyperbolic-attractor-no-box-dimension"
+license: CC-BY-4.0
